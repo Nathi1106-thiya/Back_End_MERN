@@ -1,0 +1,259 @@
+<script>
+
+    // TASK1 ( Declare and Update Variables)
+
+    var studentName="Arun";
+    let score=50;
+    score=75;
+    const course="JavaScript";
+    
+
+    console.log(studentName);
+    console.log(score);
+    console.log(course);
+
+    // course = "Python";
+
+
+    // Task2 (Test Block Scope)
+
+    function checkScope(){
+
+        
+        if(true){
+
+        var first = 10;
+        let second = 20;
+        const third = 30;
+
+       
+        }
+
+        console.log("first print",first); 
+        //  console.log(second); 
+        // console.log(third);
+ 
+        
+        
+    }
+   
+    checkScope()
+
+    // Task3 (Variable Shadowing)
+
+        let marks = 80;
+    function showMarks(){
+        let marks = 95;
+        console.log(marks); 
+              
+    }
+    console.log(marks);
+    showMarks()
+
+
+    // Task4 (Fix an if Syntax Error)
+
+ let mark=90;
+    
+    const datas=()=>{
+
+       
+        if(mark>=65){
+            console.log("65 →Pass");                                      
+        }
+
+        else{
+            console.log("35 → Fail");
+            
+        }
+    }
+    datas()
+
+    // Task5 (Stop a Function with Early return)
+    
+    function checkAge(age) {
+
+    if (age < 18) {
+        console.log("Not eligible");
+        return;
+    }
+
+    console.log("Eligible");
+}
+
+checkAge(16);
+checkAge(21);
+
+
+// Task6 (Build a Counter Using Closure)
+
+function createCounter() {
+    let count = 10;
+
+    return function () {
+        count++;
+        console.log(count);
+    };
+}
+
+let firstCounter = createCounter();
+let secondCounter = createCounter();
+
+
+firstCounter();
+firstCounter();
+secondCounter();
+firstCounter();
+
+// Task7 increment operator
+
+let total = 100;
+
+const totValue=()=>{
+
+    total +=50;
+console.log(total);
+}
+
+totValue()
+console.log(total);
+/////////////
+
+console.log(total++);
+console.log(total);
+/////////////
+console.log(++total);
+
+
+// Task8 (Coercion with +)
+
+
+let result = true + 10;
+
+console.log(result);
+console.log(typeof result);
+
+result += "Ten";
+
+console.log(result);
+console.log(typeof result);
+
+// Task9 (==&===)
+
+let enteredPin = "1234"
+let savedPin = 1234;
+
+// true
+console.log(enteredPin == savedPin);
+// false
+console.log(enteredPin === savedPin);
+
+enteredPin=Number(enteredPin);
+
+console.log(enteredPin === savedPin);
+
+
+
+// if(enteredPin==savedPin){
+//     console.log("this is only check value")
+// }
+// else if(enteredPin===savedPin){
+//     console.log("This is check data type also");
+    
+// }
+
+
+// Task10 (Falsy Values and null)
+
+let value1 = null;
+let value2 = 0;
+let value3 = "";
+let value4 = "JavaScript";
+
+if (!value1) {
+    console.log("Falsy");
+} else {
+    console.log("Truthy");
+}
+
+if (!value2) {
+    console.log("Falsy");
+} else {
+    console.log("Truthy");
+}
+
+if (!value3) {
+    console.log("Falsy");
+} else {
+    console.log("Truthy");
+}
+
+if (!value4) {
+    console.log("Falsy");
+} else {
+    console.log("Truthy");
+}
+
+
+let val1 = null;
+let val2 = 0;
+let val3 = "";
+let val4 = "js";
+
+if (val1 === null) {
+    console.log("Null");
+}
+
+if (val2 === null) {
+    console.log("Null");
+}
+
+if (val3 === null) {
+    console.log("Null");
+}
+
+if (val4 === null) {
+    console.log("Null");
+}
+
+else{
+    console.log("not null")
+}
+
+
+
+
+
+
+
+
+
+
+
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
+    
+
+
+
+
+</script>
