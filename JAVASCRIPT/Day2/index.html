@@ -18,25 +18,175 @@
 
 // multi Line
 
-let you=26;
-for(let i=0;i<=you;i++){
+// let you=26;
+// for(let i=0;i<=you;i++){
     
+//     console.log(i);
+//     // console.log(you);
+    
+// }
+// // console.log(you);
+
+
+// // Single Line
+
+// let our=""
+// for(let me=20; me<=60;me++){
+//     our+=me
+//     console.log(our);
+
+// }
+// console.log(our);
+
+
+let number=[20,30,40];
+let num="";
+for(let i=0;i<number.length;i++){
+
+    num+=number[i] + " "
+
+// console.log(number);
+
+}
+
+console.log(num);
+
+
+
+
+// const arr = ["React", "CSS", "JS"]
+//     let copy = []
+//     for (let a = arr.length - 1; a >= 0; a--) {
+
+//         console.log(arr[a]);
+
+//         copy[copy.length]= arr[a];
+
+//     }
+
+//     arr[3]="hello"
+//     copy[1]="you"
+
+  
+//     console.log(arr);
+//     console.log(copy);
+
+
+
+// sum the value
+
+let arr=[10,30,50]
+let add=0;
+
+for (let i=0;i<arr.length;i++){
+
+    // first time 0+10 then the value store in add
+    // then second time already store value 10+30
+    // then third time 40+50 then store the value in add
+
+    add=add+arr[i]
+}
+
+console.log(add);
+
+// print numbers 1 to 10
+
+for (let i=1;i<=10;i++){
+
     console.log(i);
-    // console.log(you);
     
 }
-// console.log(you);
 
+// print number in reverse
 
-// Single Line
-
-let our=""
-for(let me=20; me<=60;me++){
-    our+=me
-    console.log(our);
-
+for (let i=10;i>0;i--){
+    console.log(i);
+    
 }
-console.log(our);
+
+
+// even numbers
+
+
+for (let even=1;even<=20;even++){
+    if(even%2===0){
+        console.log(even);
+        
+    }
+}
+
+// odd numbers
+
+let count=" "
+for(let odd=1;odd<=20;odd++){
+    if(odd%2===1){
+        console.log(odd);  
+        count++   
+    }
+}
+console.log(count);
+
+
+// let numbers=50;
+
+// for(let num=5;num<number;num++){
+
+//     number++
+// }
+// console.log(num);
+
+
+
+
+
+// Sum the value
+
+
+let numbers = 472;
+let digitSum = 0;
+
+while (numbers > 0) {
+    // 472 % 10 = 2,
+    // 47%10=7,
+    // 4%10=4
+  const lastDigit = numbers % 10;
+
+//   digitSum = digitSum + lastDigit
+// 0 + 2 = 2
+// Now digitSum becomes 2,
+
+// 2+7=9
+// Now digitSum becomes 9,
+
+// 7+4=13
+// Now digitSum becomes 13,
+
+  digitSum += lastDigit;
+
+//   (472 - 2) / 10
+// 470 / 10 = 47
+// Now number becomes 47,
+
+//   (47 - 7) / 10
+// 40 / 10 = 4
+// Now number becomes 4,
+
+
+// (4 - 4) / 10
+// 0 / 10 = 0
+// Now number becomes 0,
+
+ 
+  numbers = (numbers - lastDigit) / 10;
+}
+
+// 2+7+4=13
+console.log(digitSum); // 13
+
+
+
+
+
 
 
 
