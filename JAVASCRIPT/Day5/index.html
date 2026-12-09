@@ -1,0 +1,16 @@
+<script>
+    let outer=()=>{
+        let num=10
+        let inner=()=>{
+           return num++
+        }
+        return inner
+    }
+    let count=outer()
+        console.log(count());
+         console.log(count());
+
+         
+      
+  
+</script>

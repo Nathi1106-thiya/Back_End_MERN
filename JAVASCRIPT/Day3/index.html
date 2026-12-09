@@ -22,31 +22,78 @@
 
     // Task 2
 
-    let arr=[10, 15, 20, 25, 30, 35];
-    let copy=[]
-    for(let a=0;a<arr.length;a++){
+//     let arr=[10, 15, 20, 25, 30, 35];
+//     let copy=[]
+//     for(let a=0;a<arr.length;a++){
 
-        if(arr[a]%2===1){
-            copy[copy.length]=arr[a]
+//         if(arr[a]%2===1){
+//             copy[copy.length]=arr[a]
+//     }
+//       }
+//         console.log(copy);
+
+
+//         // Task3
+//         let arr1 = [10, 20, 30, 20, 40, 20];
+// let target = 20;
+// let lastIndex = -1;
+
+// for (let i = 0; i < arr1.length; i++) {
+//     if (arr1[i] === target) {
+//         lastIndex = i;
+//     }
+// }
+
+// console.log(lastIndex);
+
+   //Task4
+
+//   let arr= [10, 20, 30, 40];
+//   let copy=[];
+//   for(let i=arr.length-1;i>=0;i--){
+//     let newcopy=arr[i]
+//     copy[copy.length]=newcopy
+      
+//   }
+// console.log(copy);
+
+
+// Task5
+
+// let all=[8, 3, 1, 1, 2, 5];
+// let count=""
+// let small=""
+// for(let a=0;a<all.length;a++){
+//     if(all[a]<2){
+//         count=all[a]
+//         count++
+//     }
+// }
+// console.log(count);
+
+
+let all = [8, 3, 1, 1, 2, 5];
+
+let first = Infinity;
+let second = Infinity;
+
+for (let a = 0; a < all.length; a++) {
+
+    // 8<8
+    if (all[a] < first) {
+        second = first;
+
+        first = all[a];
     }
-      }
-        console.log(copy);
-
-
-        // Task3
-        let arr1 = [10, 20, 30, 20, 40, 20];
-let target = 20;
-let lastIndex = -1;
-
-for (let i = 0; i < arr1.length; i++) {
-    if (arr1[i] === target) {
-        lastIndex = i;
+    else if (all[a] > first && all[a] < second) {
+        second = all[a];
     }
 }
 
-console.log(lastIndex);
+console.log(second);
 
-   //Task4
+
+  
 
    
 

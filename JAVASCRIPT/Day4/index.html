@@ -1,0 +1,191 @@
+<script>
+
+// TASK 1
+// odd number print(foreach)
+
+// let number=[3, 5, 9, 10, 12, 14];
+// number.forEach((e)=>{
+
+//     if(e%3===0){
+//           console.log(e);       
+//     }
+// })
+
+// To store a new array
+
+// let arr = [3, 5, 9, 10, 12, 14];
+// let result = [];
+
+// arr.forEach((a) => {
+//     if (a % 3 === 0) {
+//         result.push(a);
+//     }
+// });
+
+// console.log(result.join(", "));
+
+
+// TASK 2
+// Find name only in arrobj(map)
+
+// let objarr = [
+//     { name: "react", price: 5000 },
+//     { name: "JS", price: 6000 },
+//     { name: "Node", price: 36000 },
+//     { name: "HTML", price: 25000 },
+//     { name: "CSS", price: 18000 }
+// ];
+
+// let result = objarr.map((a) => {
+//     return a.name;
+// });
+
+// console.log(result);
+
+
+// TASK 3
+
+// (find)
+
+
+// let usefind = [
+//     { name: "react", price: 5000 },
+//     { name: "JS", price: 32000 },
+//     { name: "Node", price: 36000 },
+//     { name: "HTML", price: 25000 },
+//     { name: "CSS", price: 18000 }
+// ];
+
+// // Method 1
+// const newone =usefind.find((e)=>e.price>30000)
+// console.log(newone);
+
+
+// Method 2
+// let res = usefind.find((value) => {
+//     return value.price > 30000;
+// });
+
+// console.log(res);
+
+
+// TASK 4
+
+// let usefilter = [
+//     { name: "react", price: 5000 },
+//     { name: "JS", price: 85000 },
+//     { name: "Node", price: 36000 },
+//     { name: "HTML", price: 2500 },
+//     { name: "CSS", price: 18000 },
+//     { name: "FS", price:6000 },
+//     { name: "DS", price: 7000},
+// ];
+
+// let res=usefilter.filter((e)=> e.price > 5000)
+// console.log(res);
+// let maparr = res.map((e)=>e.name)
+// console.log(maparr);
+// const numbers = [1000, 2200, 35000];
+
+
+// Task-5
+
+// const arr = usefilter.map((p)=>{
+//     return{ 
+//         price : p.price
+        
+// }})
+// console.log(arr);
+// const total=arr.reduce((a,n)=>{
+//     return a+n.price;
+// },0)
+// console.log(total);
+// console.log(total/5);
+
+// Task-6
+
+// const cart = [
+//     { name: "Keyboard", price: 800, quantity: 2 },
+//     { name: "Mouse", price: 500, quantity: 0 },
+//     { name: "Headset", price: 1200, quantity: 1 }
+// ];
+
+// const filterarr = cart.filter((e)=>{
+
+//     return e.price > 500  && e.price<1200
+
+// })
+
+// console.log(filterarr);
+
+// const  find = cart.find((m)=>{
+//     return m.price > 500
+// })
+
+// console.log(find);
+
+// Task-7
+
+// const cart = [
+//     { name: "Keyboard", price: 800, quantity: 2 },
+//     { name: "Mouse", price: 500, quantity: 0 },
+//     { name: "Headset", price: 1200, quantity: 1 }
+// ];
+
+
+// let quen=cart.filter((e)=>{
+//    return e.quantity>0;
+    
+// })
+// // Create new array with name and subtotal
+
+// let total=quen.map((e)=>{
+//     return{
+        
+//     }
+// })
+// console.log(newStore);
+// console.log(quen);
+
+
+const cart = [
+    { name: "Keyboard", price: 800, quantity: 2 },
+    { name: "Mouse", price: 500, quantity: 0 },
+    { name: "Headset", price: 1200, quantity: 1 }
+];
+
+// Filter products with quantity > 0
+const selected = cart.filter((item) => {
+    return item.quantity > 0;
+});
+
+// Create new array with name and subtotal
+const result = selected.map((item) => {
+    return {
+        name: item.name,
+        subtotal: item.price * item.quantity
+    };
+});
+
+// Calculate final bill
+const total = result.reduce((sum, item) => {
+    return sum + item.subtotal;
+}, 0);
+
+console.log(result);
+console.log("Final Bill:", total);
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</script>
