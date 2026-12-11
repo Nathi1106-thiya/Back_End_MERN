@@ -147,33 +147,55 @@
 // console.log(newStore);
 // console.log(quen);
 
+// Task 8
 
-const cart = [
-    { name: "Keyboard", price: 800, quantity: 2 },
-    { name: "Mouse", price: 500, quantity: 0 },
-    { name: "Headset", price: 1200, quantity: 1 }
-];
+// const cart = [
+//     { name: "Keyboard", price: 800, quantity: 2 },
+//     { name: "Mouse", price: 500, quantity: 0 },
+//     { name: "Headset", price: 1200, quantity: 1 }
+// ];
 
-// Filter products with quantity > 0
-const selected = cart.filter((item) => {
-    return item.quantity > 0;
+// // Filter products with quantity > 0
+// const selected = cart.filter((item) => {
+//     return item.quantity > 0;
+// });
+
+// // Create new array with name and subtotal
+// const result = selected.map((item) => {
+//     return {
+//         name: item.name,
+//         subtotal: item.price * item.quantity
+//     };
+// });
+
+// // Calculate final bill
+// const total = result.reduce((sum, item) => {
+//     return sum + item.subtotal;
+// }, 0);
+
+// console.log(result);
+// console.log("Final Bill:", total);
+
+// Task 9
+
+const marks = [45, 60, 75];
+const value=""
+const updatedMarks = marks.map((mark) => {
+    return mark + 5;
+});
+console.log(updatedMarks);
+
+    updatedMarks.forEach((mark) => {
+    console.log(mark);
 });
 
-// Create new array with name and subtotal
-const result = selected.map((item) => {
-    return {
-        name: item.name,
-        subtotal: item.price * item.quantity
-    };
-});
 
-// Calculate final bill
-const total = result.reduce((sum, item) => {
-    return sum + item.subtotal;
-}, 0);
 
-console.log(result);
-console.log("Final Bill:", total);
+
+
+
+
+
 
 
 
