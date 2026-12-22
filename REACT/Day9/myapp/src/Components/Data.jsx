@@ -13,7 +13,6 @@ const Data = () => {
 
 
     const handleclick = (e) => {
-
         e.preventDefault();
         const copy = {...data};
         setinput((p)=>[...p,copy]);
@@ -22,13 +21,16 @@ const Data = () => {
     };
     const handleEdit=(e,i)=>{     
         setData(e)  
-        setEdit(i)       
+        setEdit(i)           
     }
     const handleUpdate=()=>{
         setinput((p)=>[...p].map((e,i)=>i==edit?data:e))
         setData({ userName:"",userAge:"",userEmail:""});
         setEdit(null)
-
+    }
+    const handleDelete=(index)=>{
+        setinput((p)=>[...p].filter((e,i)=>i!==index))
+       
     }
 
  return (<>
