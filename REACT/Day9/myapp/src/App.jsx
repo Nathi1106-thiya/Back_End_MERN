@@ -1,12 +1,14 @@
 import { useState } from "react"
-import FormArr from "./Components/FormArr"
+// import FormArr from "./Components/FormArr"
+import Data from "./Components/Data"
 
 
 const App = () => {
 
   return(
     <>
-    <FormArr/>
+    {/* <FormArr/> */}
+    <Data/>
     </>
   )
 }
