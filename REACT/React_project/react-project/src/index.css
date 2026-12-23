@@ -1,0 +1,91 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: 'Playfair Display', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+
+  --color-blush-50: #fff5f8;
+  --color-blush-100: #ffe4ee;
+  --color-blush-200: #ffc9de;
+  --color-blush-300: #ff9ec4;
+  --color-blush-400: #f962a2;
+  --color-blush-500: #ec3480;
+  --color-blush-600: #d61b69;
+  --color-blush-700: #b31255;
+  --color-blush-800: #931249;
+  --color-blush-900: #7a1340;
+  --color-blush-950: #4a0724;
+}
+
+@keyframes fadeInUp {
+  0% {
+    opacity: 0;
+    transform: translateY(18px) scale(0.985);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes floatSlow {
+  0%, 100% {
+    transform: translateY(0) scale(1);
+  }
+  50% {
+    transform: translateY(-16px) scale(1.04);
+  }
+}
+
+@keyframes shimmerSlide {
+  0% {
+    transform: translateX(-120%) skewX(-18deg);
+  }
+  100% {
+    transform: translateX(220%) skewX(-18deg);
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.animate-fade-in-up {
+  animation: fadeInUp 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-float-slow {
+  animation: floatSlow 9s ease-in-out infinite;
+}
+
+.card-shimmer::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  width: 55%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 228, 238, 0.28),
+    transparent
+  );
+  transform: translateX(-120%) skewX(-18deg);
+  pointer-events: none;
+}
+
+.group:hover .card-shimmer::after {
+  animation: shimmerSlide 0.85s ease forwards;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  background-color: #fff5f8;
+  font-family: var(--font-sans);
+}
+
+#root {
+  min-height: 100vh;
+}

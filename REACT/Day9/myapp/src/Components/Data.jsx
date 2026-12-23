@@ -50,8 +50,7 @@ const Data = () => {
                         <button onClick={()=>{handleEdit(e,i)}}>Edit</button>
                         <button onClick={()=>{handleDelete(i)}}>Delete</button>
                     </div>
-                ))}
-        
+              ))}
         </>
     )
 }
